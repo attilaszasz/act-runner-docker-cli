@@ -24,7 +24,7 @@ RUN apt-get update -yq && \
     chmod +x /root/.docker/cli-plugins/docker-compose
 
 # Final stage
-FROM gitea/runner:6.0.0
+FROM gitea/runner:6.0.1
 
 # Install yq and the standard C++ runtime required by Node.js.
 RUN apk add --no-cache libstdc++ yq
